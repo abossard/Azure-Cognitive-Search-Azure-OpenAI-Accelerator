@@ -14,3 +14,4 @@ botbuilder-integration-aiohttp>=4.14.4
 streamlit
 python-dotenv
 azure-ai-formrecognizer
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
